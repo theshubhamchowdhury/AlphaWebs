@@ -90,7 +90,7 @@ export const ServicesSection = () => {
               className="inline-flex items-center gap-3 text-3xl md:text-4xl font-outfit font-bold text-accent hover:text-brand-blue-light transition-colors mb-4"
             >
               <Phone className="w-8 h-8" />
-              +91 7015961124
+              +91 9330396045
             </a>
             <p className="text-primary-foreground/70 text-lg max-w-md mx-auto">
               Share your vision — strategy call is completely free.

@@ -2,19 +2,19 @@ import { Star, Quote } from "lucide-react";
 
 const reviews = [
   {
-    name: "Rohan Mehta",
+    name: "Jyotish Yadav",
     role: "E-Commerce Business Owner",
-    content: "AppixHub built my store and ran ads — got sales from day one! Incredible service and results.",
+    content: "AlphaWebs built my store and ran ads — got sales from day one! Incredible service and results.",
     rating: 5,
   },
   {
-    name: "Vikash Kaushal",
+    name: "Shubham Chowdhury",
     role: "Dropshipping Entrepreneur",
     content: "Best agency for dropshipping — great results. They understand the market and delivered beyond expectations.",
     rating: 5,
   },
   {
-    name: "Puja Sharma",
+    name: "Saara Chowdhury",
     role: "Startup Founder",
     content: "Beautiful site and real sales — loved it! The team was professional and responsive throughout.",
     rating: 4.5,

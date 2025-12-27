@@ -39,7 +39,7 @@ export const Footer = () => {
                 <span className="text-accent-foreground font-outfit font-bold text-lg">A</span>
               </div>
               <span className="font-outfit font-bold text-xl text-primary-foreground">
-                AppixHub
+                AlphaWebs
               </span>
             </a>
             <p className="text-primary-foreground/60 mb-6 leading-relaxed">
@@ -107,24 +107,24 @@ export const Footer = () => {
             </h4>
             <ul className="space-y-4">
               <li className="text-primary-foreground/60 text-sm">
-                Noida Sector 50 B Block,<br />
-                Sector 50, Noida,<br />
-                Uttar Pradesh 201301
+                Kestopur, Kolkata<br />
+                West Bengal<br />
+                India - 700101
               </li>
               <li>
                 <a
                   href="tel:+917015961124"
                   className="text-primary-foreground/60 hover:text-accent transition-colors text-sm"
                 >
-                  +91 7015961124
+                  +91 9330396045
                 </a>
               </li>
               <li>
                 <a
-                  href="mailto:info@appixhub.in"
+                  href="mailto:info@alphawebs.in"
                   className="text-primary-foreground/60 hover:text-accent transition-colors text-sm"
                 >
-                  info@appixhub.in
+                  info@alphawebs.in
                 </a>
               </li>
             </ul>
@@ -134,7 +134,7 @@ export const Footer = () => {
         {/* Divider */}
         <div className="border-t border-primary-foreground/10 pt-8">
           <p className="text-center text-primary-foreground/50 text-sm">
-            © 2025 AppixHub. All rights reserved.
+            © 2025 AlphaWebs. All rights reserved.
           </p>
         </div>
       </div>

@@ -45,7 +45,7 @@ export const HeroSection = () => {
 
           {/* Description */}
           <p className="text-lg text-primary-foreground/60 max-w-2xl mx-auto mb-10 animate-fade-up" style={{ animationDelay: "0.3s" }}>
-            AppixHub transforms your ideas into impactful mobile apps, sleek websites, and growth-oriented marketing strategies — helping your brand lead with innovation and style.
+            AlphaWebs transforms your ideas into impactful mobile apps, sleek websites, and growth-oriented marketing strategies — helping your brand lead with innovation and style.
           </p>
 
           {/* CTA Buttons */}

@@ -41,7 +41,7 @@ export const Navbar = () => {
             <span className={`font-outfit font-bold text-xl transition-colors ${
               isScrolled ? "text-foreground" : "text-primary-foreground"
             }`}>
-              AppixHub
+              AlphaWebs
             </span>
           </a>
 

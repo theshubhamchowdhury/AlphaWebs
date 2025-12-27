@@ -9,25 +9,25 @@ const contactInfo = [
   {
     icon: MapPin,
     title: "Office Address",
-    content: "Noida Sector 50 B Block, Sector 50, Noida, Uttar Pradesh 201301",
+    content: "Kestopur, Kolkata, West Bengal, India - 700101",
   },
   {
     icon: Phone,
     title: "Telephone",
-    content: "+91 7015961124",
-    href: "tel:+917015961124",
+    content: "+91 9330396045",
+    href: "tel:+919330396045",
   },
   {
     icon: Phone,
     title: "Mobile",
-    content: "+91 7857082255",
-    href: "tel:+917857082255",
+    content: "+91 9330396045",
+    href: "tel:+919330396045",
   },
   {
     icon: Mail,
     title: "Email",
-    content: "info@appixhub.in",
-    href: "mailto:info@appixhub.in",
+    content: "info@alphawebs.in",
+    href: "mailto:info@alphawebs.in",
   },
 ];
 
